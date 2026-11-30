@@ -1,0 +1,57 @@
+This package contains vtd-level demographic data, as used in Dave's Redistricting App.
+Created 2026-11-02
+
+The shapefile matching this data can be found here: https://www2.census.gov/geo/tiger/TIGER2020PL/STATE/48_Texas/48/tl_2020_48_vtd20.zip .
+
+The first two CSV column headings are GEOID20 and Name (name of the VTD).
+Subsequent column headings are in the form <category>_<year>_<dataset>[_<optional modifier>]_<field>.
+
+Categories
+	-- T = Total Population
+	-- V = Voting Age Population
+	-- E = Election
+
+Demographic Datasets, including Modifiers (Persons)
+	-- CENS = Total Population from the decennial census
+	-- CENS_ADJ = Total Population from the decennial census, Adjusted for incarcerated persons
+	-- ACS = Total Population from the 5-year American Community Survey estimate
+	-- VAP = Voting Age Population with Race Combination categories from the decennial census
+	-- VAP_NH = Voting Age Population with Non-Hispanic Race Alone categories from the decennial census
+	-- CVAP = Citizen Voting Age Population based on the 5-year American Community Survey estimate
+
+Demographic Field Names
+	-- Total = Total persons
+	-- White = White alone, not Hispanic
+	-- Hispanic = All Hispanics regardless of race
+	-- Black = Black alone or in combination with other races, including Hispanic
+	-- Asian = Asian alone or in combination with other races, including Hispanic
+	-- Native = American Indian and Alaska Native alone or in combination with other races, including Hispanic
+	-- Pacific = Native Hawaiian and Pacific Islander alone or in combination with other races, including Hispanic
+	-- BlackAlone = Black alone, not Hispanic
+	-- AsianAlone = Asian alone, not Hispanic
+	-- NativeAlone = American Indian and Alaska Native alone, not Hispanic
+	-- PacificAlone = Native Hawaiian and Pacific Islander alone, not Hispanic
+	-- OtherAlone = Other race alone, not Hispanic
+	-- TwoOrMore = Two or more races, not Hispanic
+	-- RemTwoOrMore = Remainder of two or more races, not Hispanic (for CVAP only because it does not include some race combinations already included other fields)
+
+
+
+Datasets included in this package:
+	-- T_10_CENS
+	-- T_18_ACS
+	-- T_19_ACS
+	-- T_20_CENS
+	-- T_20_ACS
+	-- T_22_ACS
+	-- T_23_ACS
+	-- T_24_ACS
+	-- V_10_VAP
+	-- V_18_CVAP
+	-- V_19_CVAP
+	-- V_20_VAP
+	-- V_20_VAP_NH
+	-- V_20_CVAP
+	-- V_22_CVAP
+	-- V_23_CVAP
+	-- V_24_CVAP
